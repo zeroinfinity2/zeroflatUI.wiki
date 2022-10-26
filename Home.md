@@ -66,3 +66,10 @@ Find the PiholeIP variable and enter your PiHole's IP address:<br />
 7. Paste it as follows: 
 `APIkey=YOUR_KEY_HERE`
 8. Save and close the file. Restart the skin and enjoy full functionality!
+
+
+
+***
+## GPU Graph
+### My GPU Graph is blank!
+As of right now, the GPU graph requires you to click on the GPU: text to generate your GPU information from your system. It will create a text file in your skin folder with the name of your GPU. You should only ever need to do this once. 
