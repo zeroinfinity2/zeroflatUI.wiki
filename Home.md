@@ -25,7 +25,7 @@ Navigate to _@Resources/includes/weathersettings.inc_ inside the skin's director
 
 <p>Save the file. Make sure you save it as weathersettings.inc and encoding is UTF-16 LE. You will run into display issues with the incorrect encoding.</p>
 
-### For Fahrenheit:
+### For Fahrenheit (default):
 `TempScale=fahrenheit` <br/>
 `TempSymbol=˚F`
 
@@ -38,7 +38,7 @@ Change the following variable to your desired unit. It is case sensitive. <br />
 `WindSpeedUnit=mph`
 
 Accepted units:
-* Miles per Hour = `WindSpeedUnit=mph`
+* Miles per Hour (default) = `WindSpeedUnit=mph`
 * Kilometers per Hour = `WindSpeedUnit=kph`
 * Meters per second = `WindSpeedUnit=ms`
 * Knots = `WindSpeedUnit=kn`
