@@ -47,5 +47,22 @@ Accepted units:
 
 ***
 ## Setting Up PiHole Monitor
+zero FlatUI has the ability to monitor your PiHole, measuring total queries, percentage of queries blocked, daily ads blocked, recent ads blocked, and the top 5 blocked urls, organized in a tasteful circular chart. It also monitors the protection status of your PiHole, and allows you to enable or disable PiHole protection by clicking the green or red text. 
 
+To enable basic functionality, all you'll need is the IP address of your PiHole. To enable full functionality, you'll need access to your API Token.
 
+Navigate to _@Resources/includes/piholeconfig.inc_ inside the skin's directory. Open it with a text editor.
+
+Find the PiholeIP variable and enter your PiHole's IP address:<br />
+`PiholeIP=127.0.0.1`
+
+### Getting your API Token
+1. Log in to your PiHole Admin console (http://pi.hole/admin/index.php)
+2. Click Settings on the left
+3. Click on the API / Web Interface tab
+4. Click "Show API Token" -> "Yes, Show API Token"
+5. Copy the Raw API Token. It will look like letters and numbers, with no whitespaces.
+6. Locate the APIkey variable in piholeconfig.inc
+7. Paste it as follows: 
+`APIkey=YOUR_KEY_HERE`
+8. Save and close the file. Restart the skin and enjoy full functionality!
